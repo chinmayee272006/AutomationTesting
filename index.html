@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Reservation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Hotel Reservation System</h1>
+
+    <div class="container">
+
+        <h2>Book Your Room</h2>
+
+        <label>Customer Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label>Select Room:</label>
+        <select id="room">
+            <option value="">Select Room</option>
+            <option value="Single">Single Room</option>
+            <option value="Double">Double Room</option>
+            <option value="Deluxe">Deluxe Room</option>
+        </select>
+
+        <label>Check-in Date:</label>
+        <input type="date" id="checkin">
+
+        <label>Check-out Date:</label>
+        <input type="date" id="checkout">
+
+        <label>
+            <input type="checkbox" id="terms">
+            I agree to the terms and conditions
+        </label>
+
+        <button onclick="bookRoom()">Book Room</button>
+
+        <button onclick="clearForm()">Clear</button>
+
+        <h3 id="message"></h3>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
